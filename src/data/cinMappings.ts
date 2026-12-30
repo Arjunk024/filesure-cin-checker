@@ -36,7 +36,7 @@ export const STATE_CODES: Record<string, string> = {
   DL: "Delhi",
   LD: "Lakshadweep",
   PY: "Puducherry",
-  LA: "Ladakh",
+  LA: "Ladakh", 
 };
 
 
